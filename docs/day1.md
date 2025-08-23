@@ -1,4 +1,4 @@
-# Day 1 – Project Kickoff 🚀
+# Day 1 – Project Kickoff 
 
 **Goals for today**
 - Set up GitHub repo and project folder structure
